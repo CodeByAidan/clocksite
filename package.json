@@ -5,7 +5,7 @@
   "resolutions": {
     "**/tar": "8.0.3",
     "**/smol-toml": "1.9.1",
-    "**/js-yaml": "5.5.0",
+    "**/js-yaml": "5.6.0",
     "**/esbuild": "0.28.2",
     "**/@vercel/python-analysis/minimatch": "11.0.9",
     "vercel/undici": "8.14.0",
