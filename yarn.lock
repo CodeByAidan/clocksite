@@ -261,9 +261,9 @@
     "@napi-rs/keyring-win32-x64-msvc" "1.2.0"
 
 "@napi-rs/wasm-runtime@^1.1.1":
-  version "1.2.7"
-  resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.7.tgz#8af2f08d9c9ef4fbbee90060dc6b5c1ca19e4739"
-  integrity sha512-zJccwplOAbgfZju95IUHazLnx9RAPtPN2YGJXI6UbrgeaR9QfPjGrQL6ERkSAtnVCA4Q+83ApGyaX5zdpCaKkQ==
+  version "1.3.0"
+  resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.3.0.tgz#c70274bc7b11008327ddf8b12fd4067ddda626c9"
+  integrity sha512-S3gO1nTb64lybyfaHQ4MCRqCvNK34ikSCjkd56vZfSYbOpAHJ+C8Word1j98tZ2J0U8Ao8tG/d4uhSusnNbjNA==
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
@@ -575,13 +575,13 @@
   integrity sha512-UTBjtTxVOhodhzFVp/ayITaTETRHPUPYZPXQe0WU0wOgxghMojXxYjOiPOauKIYNWJAWS2fd7gJgGQK8GU8vDA==
 
 "@rollup/pluginutils@^5.1.3":
-  version "5.5.1"
-  resolved "https://registry.yarnpkg.com/@rollup/pluginutils/-/pluginutils-5.5.1.tgz#a6024861c0897668ef1e3911e52c2703da449237"
-  integrity sha512-P9ZvnfouRu4MSC+ilERaw6FmZs8zqKhpHxEs4aGDGWQAMzQGXnhvCSvoNwokfNvdt7t3Y5Y4p6gStQgezeIqug==
+  version "5.6.1"
+  resolved "https://registry.yarnpkg.com/@rollup/pluginutils/-/pluginutils-5.6.1.tgz#d15d666ec9e774a9557e4d19adbc9e2cdaf57a4a"
+  integrity sha512-UlITTvTz384lAedpWucinI8jncqZ8tTf4CqupMVwu5NAoLYkugx4qQuw6WhST2gYKjg5UKiklmg32imWF2bX8Q==
   dependencies:
     "@types/estree" "^1.0.0"
     estree-walker "^2.0.2"
-    picomatch "^4.0.2"
+    picomatch "^4.0.4"
 
 "@sinclair/typebox@0.25.24":
   version "0.25.24"
@@ -627,10 +627,10 @@
   dependencies:
     undici-types "~5.26.4"
 
-"@vercel/backends@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/backends/-/backends-29.0.0.tgz#df8494e140467d0aa1017fc388066559c2f9d1ed"
-  integrity sha512-ZQv9QAcHCqMgMRfmZPQAllMONo4w5YEsHtOUq/1qojkDAO10P7Vfo0FWdOnVVs5XX5hztUw4LxtQTSg1TaHskQ==
+"@vercel/backends@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/backends/-/backends-34.0.0.tgz#06aacc859d7aba1c048714c5e86fbfe4f1620952"
+  integrity sha512-5/hT+6cKFUZf2kvGHssvtHWGl5RT4XwQxawgQ9D6NgPpg1OWoshDS84MSY+cKhONRszUczpoXAn9n8YX+yy2TA==
   dependencies:
     "@vercel/nft" "1.10.0"
     "@vercel/static-config" "3.4.4"
@@ -658,28 +658,28 @@
     throttleit "^2.1.0"
     undici "^6.23.0"
 
-"@vercel/build-utils@15.7.0":
-  version "15.7.0"
-  resolved "https://registry.yarnpkg.com/@vercel/build-utils/-/build-utils-15.7.0.tgz#87db82e321d12f78f33f687dbe8f7913c126db04"
-  integrity sha512-851SQdDE+oEBo8hEst+ja+M2DNOrP87qmf5fV/f5CO6MzAfk1Dw0fIp/6jkOVadnbXCl9d0YDpQty9+uYzNj4A==
+"@vercel/build-utils@15.12.0":
+  version "15.12.0"
+  resolved "https://registry.yarnpkg.com/@vercel/build-utils/-/build-utils-15.12.0.tgz#dd81015b485e671874235fcbefa92c28b6c2e7bb"
+  integrity sha512-ndjEHcxMwpOlQVLjceyEEieI/QLOjDLlk2BAaSYdLV50yGjnAQO7Mw4YjPSmRn7UaCNAeaFOzXnZnUDTrI/28g==
   dependencies:
     cjs-module-lexer "1.2.3"
     es-module-lexer "1.5.0"
 
-"@vercel/cervel@0.1.99":
-  version "0.1.99"
-  resolved "https://registry.yarnpkg.com/@vercel/cervel/-/cervel-0.1.99.tgz#d7facf75e5c428fd83c6f39386c01ec58a5c3aae"
-  integrity sha512-GMNAy+8xLASmL81VQiZUmc2BsOQ9MyY4ALPpy3xZBg9GaakVs24RrcguxQIunNfT3TzYO8Rc30RYuyfLr3bIzg==
+"@vercel/cervel@0.1.104":
+  version "0.1.104"
+  resolved "https://registry.yarnpkg.com/@vercel/cervel/-/cervel-0.1.104.tgz#3c3994fd68be0c042cd051072510ea10de0daa8a"
+  integrity sha512-SUbu0LbFjv2lcLnh7B0fcHa59kPIN2UDTn6j0mGz/VixQKNVGqiujSf7RVvZ5VxDDTxUeIfXgaCpU/Ht1HFDyw==
   dependencies:
-    "@vercel/backends" "29.0.0"
+    "@vercel/backends" "34.0.0"
 
-"@vercel/cli-auth@0.4.3":
-  version "0.4.3"
-  resolved "https://registry.yarnpkg.com/@vercel/cli-auth/-/cli-auth-0.4.3.tgz#f0320370b21fc9a4770a28d0d7f644d3f4df9107"
-  integrity sha512-qzLBjfjIoUsgK/r/uxsCJiRnX11ybIOO4915kJZllFNV8+m495HmFO+eqPMjqf/7o54IhV46q1Ghu+lJb6rbyw==
+"@vercel/cli-auth@0.4.4":
+  version "0.4.4"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-auth/-/cli-auth-0.4.4.tgz#71f7db89a416c1079707818e6f1fce436d03877e"
+  integrity sha512-+EfsS9hSFXbmBoNW1I5RtmdNj3VW9zsOX6y1nGtxvBNRXb4SVzzVz2B0i2gi5M39EAfvjJbyek1karAsUGHDRA==
   dependencies:
     "@napi-rs/keyring" "1.2.0"
-    "@vercel/cli-config" "0.4.0"
+    "@vercel/cli-config" "0.5.0"
     async-listen "3.0.0"
     open "8.4.0"
     zod "^4.6.6"
@@ -692,10 +692,10 @@
     xdg-app-paths "5"
     zod "4.1.11"
 
-"@vercel/cli-config@0.4.0":
-  version "0.4.0"
-  resolved "https://registry.yarnpkg.com/@vercel/cli-config/-/cli-config-0.4.0.tgz#2556206f23b803cb0f41bf2cbb41434d3666afeb"
-  integrity sha512-7+DnWjfcHA/u2FjiPMknhlqZFmJZZq1qS5ziIxNH+3zNBo2U4NQjkJABKDGMZlLBlBLK94RXuA2dceC4SCFumA==
+"@vercel/cli-config@0.5.0":
+  version "0.5.0"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-config/-/cli-config-0.5.0.tgz#3b8bf488fbc6d6f0f772bf67071c203cdb534a94"
+  integrity sha512-ERn+yBAmw/SpMRZnA1CAIUxG2RfA+KbQqLtN41AltXxZSyTDVHfXoZprmXrCVIEQmYdWOQ7grmfyESTAS+K7yA==
   dependencies:
     xdg-app-paths "5.1.0"
     zod "^4.6.6"
@@ -707,88 +707,68 @@
   dependencies:
     execa "5.1.1"
 
-"@vercel/cli-support@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/cli-support/-/cli-support-68.0.0.tgz#f795198d7b3fd67fcdeb6f89ba223a8456f4db25"
-  integrity sha512-g8VMRFJ7smEmCT2+6GShj0e/akYGbQM17ev0BJ87pTu6V8g2fM3P7XjeVMDNhVEeFb0pqBW44bU2XHlpO/WRNQ==
+"@vercel/cli-support@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/cli-support/-/cli-support-68.10.0.tgz#97c04bb65cbcfaa9811b77451f16145570d1ea41"
+  integrity sha512-eo3PC7COFWN23W1BZPZcQDWTCZWm0B8mL5xIZn+HJtA7rgzwUypVhxkLhx/w4dzwnFECQX+VAOUUCyel3bOtEA==
   dependencies:
-    "@vercel/backends" "29.0.0"
+    "@vercel/backends" "34.0.0"
     "@vercel/blob" "2.9.0"
-    "@vercel/build-utils" "15.7.0"
-    "@vercel/cli-auth" "0.4.3"
-    "@vercel/cli-config" "0.4.0"
-    "@vercel/container" "29.0.0"
-    "@vercel/detect-agent" "1.2.7"
-    "@vercel/elysia" "29.0.0"
-    "@vercel/express" "29.0.0"
-    "@vercel/fastify" "29.0.0"
+    "@vercel/build-utils" "15.12.0"
+    "@vercel/cli-auth" "0.4.4"
+    "@vercel/cli-config" "0.5.0"
+    "@vercel/container" "34.0.0"
+    "@vercel/detect-agent" "1.2.8"
+    "@vercel/elysia" "34.0.0"
+    "@vercel/express" "34.0.0"
+    "@vercel/fastify" "34.0.0"
     "@vercel/fun" "1.3.6"
-    "@vercel/go" "32.0.0"
-    "@vercel/h3" "29.0.0"
-    "@vercel/hono" "29.0.0"
-    "@vercel/hydrogen" "30.0.0"
-    "@vercel/koa" "29.0.0"
-    "@vercel/nestjs" "29.0.0"
-    "@vercel/next" "33.0.0"
-    "@vercel/node" "34.0.0"
-    "@vercel/prepare-flags-definitions" "0.6.1"
-    "@vercel/python" "35.0.0"
+    "@vercel/go" "37.0.0"
+    "@vercel/h3" "34.0.0"
+    "@vercel/hono" "34.0.0"
+    "@vercel/hydrogen" "35.0.0"
+    "@vercel/koa" "34.0.0"
+    "@vercel/nestjs" "34.0.0"
+    "@vercel/next" "38.0.0"
+    "@vercel/node" "39.0.0"
+    "@vercel/prepare-flags-definitions" "0.8.0"
+    "@vercel/python" "40.0.0"
     "@vercel/python-analysis" "0.16.0"
-    "@vercel/redwood" "31.0.0"
-    "@vercel/remix-builder" "34.0.0"
-    "@vercel/ruby" "31.0.0"
-    "@vercel/rust" "30.0.0"
-    "@vercel/static-build" "31.0.0"
+    "@vercel/redwood" "36.0.0"
+    "@vercel/remix-builder" "39.0.0"
+    "@vercel/ruby" "36.0.0"
+    "@vercel/rust" "35.0.0"
+    "@vercel/static-build" "36.0.0"
     chokidar "4.0.0"
+    debug "4.4.3"
     esbuild "0.27.0"
     jose "5.9.6"
     jsonc-parser "3.3.1"
     luxon "^3.4.0"
-    sandbox "5.0.0"
     smol-toml "1.5.2"
     undici "5.29.0"
     uuid "14.0.1"
     zod "4.6.7"
 
-"@vercel/container@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/container/-/container-29.0.0.tgz#6632548601ace7f6d7bfcb56df5cf7b3d557e439"
-  integrity sha512-WRY8mKKKtxC2tw8KYo1RE87ndTN8qUgJvG8vXQKTNWlbyw3M4O4DMPtk/CzWxX7xGMLxTQ3QBv4cFQgYuPlSIQ==
+"@vercel/container@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/container/-/container-34.0.0.tgz#40bf4d361366dc9fd5a1378a520e1cf3ec57e300"
+  integrity sha512-urE2kNWdoaXki2t3kTGp7Vc6dKW28iyw8hU0pfTTyCG3HG2a/QtFs81q4CfU6BvycyjT7a/ekcQh5us/KWyW9A==
   dependencies:
     smol-toml "1.5.2"
     tar "7.5.11"
 
-"@vercel/detect-agent@1.2.5":
-  version "1.2.5"
-  resolved "https://registry.yarnpkg.com/@vercel/detect-agent/-/detect-agent-1.2.5.tgz#d9d928a4b808db0745fa9708ad02d0c531bd7554"
-  integrity sha512-0krENrjuitlW8s6TJu0MlqCevyCU7K7JK63jZAf7xZ6n17tx+vUEwzHT3sTxawtwZxaW21hu+oFUpoOrm49FsQ==
+"@vercel/detect-agent@1.2.8":
+  version "1.2.8"
+  resolved "https://registry.yarnpkg.com/@vercel/detect-agent/-/detect-agent-1.2.8.tgz#c54d5ddc11dab6fa2535b67b8ec2d69cbf766fee"
+  integrity sha512-UWwp3rThh2jY0vHU+acV/VlgypTiujhyhWB+O2wKJXHT+5JDqYid41wwX7Vm4zyy18UChNGkd3auMHCztXWktg==
 
-"@vercel/detect-agent@1.2.7":
-  version "1.2.7"
-  resolved "https://registry.yarnpkg.com/@vercel/detect-agent/-/detect-agent-1.2.7.tgz#e67a49607a97a5d0c0500277a0f83b4f807cd4e6"
-  integrity sha512-5tWaC9V+u4SHcSMKBz9FQb3Dhl/1A2lQ6QqHovu8uQeb8dTyjEevpJMANm/uQEn/usYB63fpdjWYjkJ8/bGtjA==
-
-"@vercel/drives@1.0.0":
-  version "1.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/drives/-/drives-1.0.0.tgz#f75881e8d9542ab90e1d2466416f139918e1a72a"
-  integrity sha512-5d/Gqvz5BRtN+klLJ3vMeHHbCFZvJx7pkNaRlyIny5WcA/YEH/TzQTmtXyuQ/1tX2kXDWrr3zKoDbHtaOZtCpA==
+"@vercel/elysia@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/elysia/-/elysia-34.0.0.tgz#3a2cd8e29205d6acd4b5302d677fd77a6592cd25"
+  integrity sha512-KabEe2uDQCioT9d1T9oMApCaGU/GLm12E1TsYBYj7zFw51aIBpPvXTb2qYMuDmJnfASMttgpxQnG1YP5mbL+gA==
   dependencies:
-    "@vercel/cli-config" "0.4.0"
-    "@vercel/detect-agent" "1.2.7"
-    "@vercel/oidc" "4.0.9"
-    "@workflow/serde" "4.1.0-beta.2"
-    async-retry "1.3.3"
-    ms "2.1.3"
-    picocolors "^1.1.1"
-    undici "^8.12.4"
-    zod "^4.6.7"
-
-"@vercel/elysia@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/elysia/-/elysia-29.0.0.tgz#c61d4bd315879c3520968b431497fd0624da47d4"
-  integrity sha512-ae3sQB3gbRPD5EXNFwZy54faADhNJcYwWr1kJLTdI2aGPDCIZURJeE4ycu3J8ogdGaVTFAf1cTSrvYqJ9aQJNw==
-  dependencies:
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
 
 "@vercel/error-utils@2.2.1":
@@ -796,25 +776,25 @@
   resolved "https://registry.yarnpkg.com/@vercel/error-utils/-/error-utils-2.2.1.tgz#41925c91f931465abdb4028d9e3fad0c7a8f5ef5"
   integrity sha512-9DhP8jP7raLML4hGsBemxX5fXuQnu5xxMV+HjGygGbzEmVK/+KyJ3QP2Cw7PdF0uXdb9N0Qa4c3tRGH34ZX6vw==
 
-"@vercel/express@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/express/-/express-29.0.0.tgz#09a81bfb4196babf40cd225ef0d51b36992fede1"
-  integrity sha512-EC6IEfx6tqDHtXSDJq48aE/UV4IrLVe4SAFsVsUrAm34HCv9E+lvHvkP8/YsO5vf1is5y4/EsTE+e6v4kAtpTQ==
+"@vercel/express@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/express/-/express-34.0.0.tgz#c384accc7c94fc1fcc2bc533677d66f1b1f3cc4f"
+  integrity sha512-YN7elY9JrfV0mDIIubYl/vf0jdrmMY8HxfFadX3yLrbD2v1A3ZgHYMwPahvjBeQbyQU5hX24Iom6aK+FlCUDxA==
   dependencies:
-    "@vercel/cervel" "0.1.99"
+    "@vercel/cervel" "0.1.104"
     "@vercel/nft" "1.10.0"
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
     fs-extra "11.1.0"
     path-to-regexp "8.3.0"
     ts-morph "12.0.0"
 
-"@vercel/fastify@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/fastify/-/fastify-29.0.0.tgz#3a4fd8d7c3ea8e0ff52da81bf79dfb7aa18be7b9"
-  integrity sha512-zBlcw4MiB4gEc7kyDWM/9AX9xqQtmY7EYBoP26HywJngdYw58Fryz4YbI5VI/qt8Fmq5xqwUXLoXMFyBIN3+MA==
+"@vercel/fastify@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/fastify/-/fastify-34.0.0.tgz#a8e3f22551b6adfc848ee9f27609a07b9cae1ae5"
+  integrity sha512-h/mvBac6WCBsmQytLfoidiWVHXu5mZwJjr3q/lBD9jg7TcGR1f4zX2ksa/+Qk5HtdrIDm+7R81A9EFzi7smUQg==
   dependencies:
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
 
 "@vercel/fun@1.3.6":
@@ -846,72 +826,72 @@
   dependencies:
     web-vitals "0.2.4"
 
-"@vercel/gatsby-plugin-vercel-builder@2.2.91":
-  version "2.2.91"
-  resolved "https://registry.yarnpkg.com/@vercel/gatsby-plugin-vercel-builder/-/gatsby-plugin-vercel-builder-2.2.91.tgz#3edd1e5b680f6ef11bca259355a17757cd219394"
-  integrity sha512-VKCrgKbMit+jDzyuq8WjQiNbUeqZiolouq99PRYuREOO/WrCbL2GrPWN+TdfjiVk2BEQT44SKmy+fpk1b3X4qA==
+"@vercel/gatsby-plugin-vercel-builder@2.2.96":
+  version "2.2.96"
+  resolved "https://registry.yarnpkg.com/@vercel/gatsby-plugin-vercel-builder/-/gatsby-plugin-vercel-builder-2.2.96.tgz#a275f80487ede640fe10b90368ea757a006174ff"
+  integrity sha512-DR0S2Ffm/FltuNL4p+KGLNMAgZpTt4a9V/QwSWs31XaBdXhztJwHCq0fsZ8zkgIc9B5KBpDM1/FwCdWCkr5jBw==
   dependencies:
     "@sinclair/typebox" "0.25.24"
-    "@vercel/build-utils" "15.7.0"
+    "@vercel/build-utils" "15.12.0"
     esbuild "0.27.0"
     etag "1.8.1"
     fs-extra "11.1.0"
 
-"@vercel/go@32.0.0":
-  version "32.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/go/-/go-32.0.0.tgz#f38178f5c243100851642bccae9e28e6199734b5"
-  integrity sha512-BtLIZDf+QjBAV3nVioKh4LDDD9IR+3qUExfqhICOgrVMR+UFUmhMMfWHB/GEX6K29recnCdMQpq1rQEUO6V7Yw==
+"@vercel/go@37.0.0":
+  version "37.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/go/-/go-37.0.0.tgz#79da8210105a8b170dc00668c3491fc3ee75e129"
+  integrity sha512-9GpUgPsLNwkIDIlMW/4/qmtyKREJuaXOm8on5vo6J0BrvCRmiaMpYnZ0LE5A0OsHbIBQ+2R50ifPjC/vM6mdhQ==
 
-"@vercel/h3@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/h3/-/h3-29.0.0.tgz#263dabaa8cbbe1f1ae9d86c01ad6d59d2a217b79"
-  integrity sha512-38hJ6TvIWjBTfRooDy+225hnjPEgvB4+ua5xgDhjmJ1qGkVwuYL7IFQoRQdQBVDJniR93VqTdHpSnADkF0atpg==
+"@vercel/h3@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/h3/-/h3-34.0.0.tgz#2de36db9ad5cd24711e769686d777512ce4ab6b6"
+  integrity sha512-gNkxLqu+y1+crrNabb9l8qEgfQ0CkhrfrZENSYI0TgirMlg+54ByiUx5feoXF7MOaUXafsxAHk80GYJm+4Rt4Q==
   dependencies:
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
 
-"@vercel/hono@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/hono/-/hono-29.0.0.tgz#4604214fa67dda9a37828b43af6f6d2651546821"
-  integrity sha512-foWEhkOhcl2RfcWLrlYh/K1Ozlck2+Qf4PF2cj3rVq5iM2aCbIKLXddcsYqyt/VLAMEczXMVhZvchpaZO6Ap0g==
+"@vercel/hono@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/hono/-/hono-34.0.0.tgz#5d4662764fea47d51530d24737be3f9f058feb27"
+  integrity sha512-klAgm7ByuGQFJU+l0RtXDZ5blJo8TcPBkg0bYd9ZxQJvES8rujY85Rf3yZYS6OVi04fMMaKwXxRhg/9+QsghPA==
   dependencies:
     "@vercel/nft" "1.10.0"
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
     fs-extra "11.1.0"
     path-to-regexp "8.3.0"
     ts-morph "12.0.0"
 
-"@vercel/hydrogen@30.0.0":
-  version "30.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/hydrogen/-/hydrogen-30.0.0.tgz#d260fd0d803a0c0bd7eae4ce159e246b790e105a"
-  integrity sha512-dIuniKi4BxjjnMrp5NONyoXpVYJ8KEDxbnkdPQ25lJ9ldHQmNHs0C/sAFDkeDC71azINmov4k0g7DQds0ZUjug==
+"@vercel/hydrogen@35.0.0":
+  version "35.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/hydrogen/-/hydrogen-35.0.0.tgz#d9462ddb5fbc5b0f68068bbe0ecfcc117a3385ff"
+  integrity sha512-+MhPZlPWLrpEJwtdZqMF1eIUUsJeUyLsUu7koISdKMJl6oMne3KNn5nAKUZj4cNovOzEM37S2iOCI3G/kMzNgA==
   dependencies:
     "@vercel/static-config" "3.4.4"
     ts-morph "12.0.0"
 
-"@vercel/koa@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/koa/-/koa-29.0.0.tgz#52a27d2c13ca01108df4158e34ac2fa9ac0e036b"
-  integrity sha512-w424xdqjz7Wbtg3aUAhETtCZ8Bh9CLRDHs7E92cLt1xUd09SP3AOlfeChvjPj8lXweZJLj6+Vnk+U8EIUnXzmA==
+"@vercel/koa@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/koa/-/koa-34.0.0.tgz#4bc4de49fe7b705e41096f605afa799af0ee977c"
+  integrity sha512-zKSAypO8XV1hOsBwsmxTJv+9BPmcvbC3jxKZoFWlsya0bj+y4SPBTJSoFkoUdo2KJn3DnJPgR6V2kuqujMGbDw==
   dependencies:
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
 
-"@vercel/nestjs@29.0.0":
-  version "29.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/nestjs/-/nestjs-29.0.0.tgz#752725851fe663039e3b1733e5b2f460cb37e4c2"
-  integrity sha512-2JvwR+zNphJqWIjLw+qzKw9/jGx6hUQfqigBR5PjC1MOfVRPxNc0Ragsaqte6KPSOFi7svE4wAPgAX37lWVv9g==
+"@vercel/nestjs@34.0.0":
+  version "34.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/nestjs/-/nestjs-34.0.0.tgz#42e70f8778b55e1ffd99a384a3b5d67e60fb8dd4"
+  integrity sha512-JimIvFjNHgeiYuhx9OUUSb9FfaSa605DnusSmDHRKeXPisXGB8Dlt7oMlj7qSMIN+Cd7a/vpo5IA5MJSIt7y7Q==
   dependencies:
-    "@vercel/node" "34.0.0"
+    "@vercel/node" "39.0.0"
     "@vercel/static-config" "3.4.4"
 
-"@vercel/next@33.0.0":
-  version "33.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/next/-/next-33.0.0.tgz#784d56ad59ee60824720fd18d5dca77273357b85"
-  integrity sha512-igZdqlX4vCbZYx3QtPD2HlVzwfhCirYygZdYS4r0cRtNGmRh7s0BAh+A3lh/l2H1PaXQsmHnx36kH8f2A+wcwg==
+"@vercel/next@38.0.0":
+  version "38.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/next/-/next-38.0.0.tgz#e5f1b3f3793ed546a1b63c759def00e605a82afa"
+  integrity sha512-91nxpLCi02RBo+YDunfNos2P22H+WR0Lx9TKnE148KpzqYOYekvbyx4ShuZ7oB4oBBZFQHpv/H9ytJMzWhKG0g==
   dependencies:
-    "@vercel/container" "29.0.0"
+    "@vercel/container" "34.0.0"
     "@vercel/nft" "1.10.0"
 
 "@vercel/nft@1.10.0":
@@ -932,10 +912,10 @@
     picomatch "^4.0.2"
     resolve-from "^5.0.0"
 
-"@vercel/node@34.0.0":
-  version "34.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-34.0.0.tgz#ba06227c4e43aa130b7d620c1f25c635076a27e4"
-  integrity sha512-rrijN7XblFwa62tnZqrpDED231+NZolLYjlv2f5y7O+saMsM2igazPSkTm0xmWhmLlkrdAorqustdVnLuL6lCg==
+"@vercel/node@39.0.0":
+  version "39.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/node/-/node-39.0.0.tgz#c9eaf79f349ab56a11a644c7ff17f099cb0d6e3f"
+  integrity sha512-+8SyHKL8vuizlqC9xQDuIUUnXkBG535Z37T90FtMsuUbFyDr+zDU+SiEDQgP7IdiK1WB8MEIN4nJjK47bBJ1sw==
   dependencies:
     "@edge-runtime/node-utils" "2.3.0"
     "@edge-runtime/primitives" "4.1.0"
@@ -959,24 +939,6 @@
     typescript "npm:typescript@5.9.3"
     undici "5.28.4"
 
-"@vercel/oidc@4.0.0":
-  version "4.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-4.0.0.tgz#e53d15b994893e637314b83fa82e0e3444f9cc22"
-  integrity sha512-ko6ATeRUlHZMB5hLFdC7+/Q1dI2f3NX3gZHxtpALdkxurwjD5HFHGWYF+4o+4SF0E47jg6KzcHknmRpHcKgJ5A==
-  dependencies:
-    "@vercel/cli-config" "0.3.1"
-    "@vercel/cli-exec" "1.0.1"
-    jose "^5.9.6"
-
-"@vercel/oidc@4.0.9":
-  version "4.0.9"
-  resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-4.0.9.tgz#fdfc2c3d29c86df04bfb2349b9e5b104f0cf03ef"
-  integrity sha512-LBNEPlKHv3ZAhOX2Dcj1hrxdmqYrdzxukGltouKbyjU8IeJvAFSuOHn5X0ZWg0qG2huANcgrHAb03giWeUyubQ==
-  dependencies:
-    "@vercel/cli-config" "0.4.0"
-    "@vercel/cli-exec" "1.0.1"
-    jose "^5.9.6"
-
 "@vercel/oidc@^3.6.1":
   version "3.8.10"
   resolved "https://registry.yarnpkg.com/@vercel/oidc/-/oidc-3.8.10.tgz#bc4c2489bb53ab52fed7194c4c6649ea4e2af400"
@@ -986,10 +948,10 @@
     "@vercel/cli-exec" "1.0.1"
     jose "^5.9.6"
 
-"@vercel/prepare-flags-definitions@0.6.1":
-  version "0.6.1"
-  resolved "https://registry.yarnpkg.com/@vercel/prepare-flags-definitions/-/prepare-flags-definitions-0.6.1.tgz#7254ed7a1e0e074d12f2a05a6e465d7c5f1be7a5"
-  integrity sha512-0Z4ULrbGwiff425y7R4G+HKkgL/aRDPEzWL/iQvhxHJCO0OONst3d28XWKUIxRUQ1GF36/3K/W79CGzDzd7ovw==
+"@vercel/prepare-flags-definitions@0.8.0":
+  version "0.8.0"
+  resolved "https://registry.yarnpkg.com/@vercel/prepare-flags-definitions/-/prepare-flags-definitions-0.8.0.tgz#25182a69b92699ee90ed0e76973eab353ef9f036"
+  integrity sha512-ew2vg7zdeVTi7P2uK4iBmPzOH/SA35PFjagpLMmQxRbxinZ3Uza1R3mVl8I7XJ5koeeVZIa9JN3Y9TCXYU1Muw==
 
 "@vercel/python-analysis@0.16.0":
   version "0.16.0"
@@ -1003,27 +965,27 @@
     smol-toml "1.5.2"
     zod "4.6.7"
 
-"@vercel/python@35.0.0":
-  version "35.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/python/-/python-35.0.0.tgz#5045b098d5288ee67de4a6ac0c92a0668af02d3c"
-  integrity sha512-refxiNO1p1Hzb7sXg0uhkAUAs6CuJvZ2KKGyL/C/aXjrbVpanNhaP1fiAIodv6o6/rSAI2xzjdzp3VfoDnS73g==
+"@vercel/python@40.0.0":
+  version "40.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/python/-/python-40.0.0.tgz#6d25cdf0edd8056163d8ff3a36f2b48d4717df4f"
+  integrity sha512-lJqGGUm6ASzIJ8gnhR4VBW4fyh5zUnHQpnkDdC/sluRug0VjQWxe9Ui6P6TDwzRsUjKnrVjfBYS5gKtjylyIzQ==
   dependencies:
     "@vercel/python-analysis" "0.16.0"
 
-"@vercel/redwood@31.0.0":
-  version "31.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/redwood/-/redwood-31.0.0.tgz#6534bd41b362936493fbaefdbc7ad96d9e18375d"
-  integrity sha512-M9X44LODNXK7ZAqw8DZxQZYmQo89B1nV/wmVrhD+2RLQDEbrDEwCgYYIbD0Uda81MIadVnso8tuNZPt7WRN/ug==
+"@vercel/redwood@36.0.0":
+  version "36.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/redwood/-/redwood-36.0.0.tgz#3df973dbbcd046afcf60d04a2cc3c9d935e823a8"
+  integrity sha512-ztQf39PYwAJ2L4KPFUEXCu+ffd3l4atxcQFr5vhEISpkNCrDQW0oLPyL9IGgcjsdMLuKgQNuMbxUfsssXzDsUQ==
   dependencies:
     "@vercel/nft" "1.10.0"
     "@vercel/static-config" "3.4.4"
     semver "6.3.1"
     ts-morph "12.0.0"
 
-"@vercel/remix-builder@34.0.0":
-  version "34.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/remix-builder/-/remix-builder-34.0.0.tgz#c8807bd878ffc9930ce112a19795543b117f4ad3"
-  integrity sha512-kLOZYlk1PnN7FAfnN/ouaRjfPhNQiBW3yW5p/VU9gCo2DtnIARCVrvR4Ac/5IwK/zZV/T0TriPR5+wUqg4yPCg==
+"@vercel/remix-builder@39.0.0":
+  version "39.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/remix-builder/-/remix-builder-39.0.0.tgz#fb0167c78b1920fe89223e81c17aa8c1b34646aa"
+  integrity sha512-yP2oeRZVwp4p46jbnP9dy2t02iETpf1Zku8Dm+ozDTAt//NEMYuFdTBNuUZ2/BfiHUkhIim6YKROkspH52ZPaA==
   dependencies:
     "@vercel/error-utils" "2.2.1"
     "@vercel/nft" "1.10.0"
@@ -1032,47 +994,27 @@
     path-to-regexp-updated "npm:path-to-regexp@6.3.0"
     ts-morph "12.0.0"
 
-"@vercel/ruby@31.0.0":
-  version "31.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/ruby/-/ruby-31.0.0.tgz#8a65747ed8805d2fedbfd881420b901da5209a4c"
-  integrity sha512-ZPJ9iJDfajUA8s7nud1nmagc6aVyImgcEpEIQOJfJvJ5uakC0M2rA2NAg1HDJJmUgvLX46S2b/yMV8aDsbgXKw==
+"@vercel/ruby@36.0.0":
+  version "36.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/ruby/-/ruby-36.0.0.tgz#3b22bff60e58b24b3b86f82e9974716dbe99600a"
+  integrity sha512-drikr2mcA5w7HZ7NtxoyJLulPyooxA/0gm/AOF7RTIG9rBSCTD0Nt+V1Cx7gc332SHUuDGpEQbZKjmYQ3WTXqw==
 
-"@vercel/rust@30.0.0":
-  version "30.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/rust/-/rust-30.0.0.tgz#c891d43498dc459b0301b4afb686144d067c9d8b"
-  integrity sha512-CZn6Fcr26HRTUDJEZgwCkHeghADymdxMCMhMAmImbJ+qKWc/CYnzUvfV39SjUD6WzXAtOawEjfXOJtAq1ybiQg==
+"@vercel/rust@35.0.0":
+  version "35.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/rust/-/rust-35.0.0.tgz#5929ddc2d7386ed8acc2548e1eb6b5d11f4d5b88"
+  integrity sha512-pRBf/M81/cgpL+nJ0E6pNm7OlYLtaGiVWDpPLnBaPC6VcYhnIE1lYIfrHM7WWiB9XfYe9CK/dUHgMQOIe1ywWg==
   dependencies:
     execa "5"
     get-port "5.1.1"
     smol-toml "1.5.2"
 
-"@vercel/sandbox@5.0.0":
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/sandbox/-/sandbox-5.0.0.tgz#7763cac37d73775c66952c58460df864dbe97319"
-  integrity sha512-wi7t2wMa7kTRpz27qIyTXig5IhPuExw5a84k6VtrlCLiKKzQnfKw/QqeZKQ3C4skc4OdAJGm7mUTKVphc1u5+Q==
-  dependencies:
-    "@vercel/detect-agent" "1.2.5"
-    "@vercel/drives" "1.0.0"
-    "@vercel/oidc" "4.0.0"
-    "@workflow/serde" "4.1.0-beta.2"
-    async-retry "1.3.3"
-    jose "6.2.3"
-    jsonlines "0.1.1"
-    lru-cache "^10.4.3"
-    ms "2.1.3"
-    picocolors "^1.1.1"
-    tar-stream "3.1.7"
-    undici "^8.12.4"
-    xdg-app-paths "5.1.0"
-    zod "^4.6.7"
-
-"@vercel/static-build@31.0.0":
-  version "31.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/static-build/-/static-build-31.0.0.tgz#1870fb228a634a0805fec43d91cdee2caebed1de"
-  integrity sha512-37oTb9iflmrBzjAUGcp/NBNkCSF36Rs5WjqAUXHHUCUJ1dK1+QsZvU4XuzydmWVn+r+du5w06ktwu0jKvY7ZQw==
+"@vercel/static-build@36.0.0":
+  version "36.0.0"
+  resolved "https://registry.yarnpkg.com/@vercel/static-build/-/static-build-36.0.0.tgz#5b62b787fc13eceec1cb83d890de85d6c869d27d"
+  integrity sha512-VTJhKZI5MDNiz4slnheBR0O2kMPT/rIJ4J/U/0zEfmF//RFSgSCdZydGqcRdB7ww7UMin/7MSQ+PW5MBetQ2Fg==
   dependencies:
     "@vercel/gatsby-plugin-vercel-analytics" "1.0.12"
-    "@vercel/gatsby-plugin-vercel-builder" "2.2.91"
+    "@vercel/gatsby-plugin-vercel-builder" "2.2.96"
     "@vercel/static-config" "3.4.4"
     ts-morph "12.0.0"
 
@@ -1086,50 +1028,45 @@
     oxc-parser "0.121.0"
     ts-morph "12.0.0"
 
-"@vercel/vc-native-darwin-arm64@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-arm64/-/vc-native-darwin-arm64-68.0.0.tgz#73be0c443976347c6cb1730071d604602f0b98ed"
-  integrity sha512-SMk/aHIp25QF0FaoKSfn/KpGaInYezdrABp+HSqsXLfbTbUpuqlibX6lvc5tjpLmm69oxtJEcAAFiKFsqfKU4A==
+"@vercel/vc-native-darwin-arm64@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-arm64/-/vc-native-darwin-arm64-68.10.0.tgz#0b97c1b36f52c0eff95b2d1413bad07e47b186c1"
+  integrity sha512-LuRYuLy353xR4nYTsHaNgJeVNeIBl6LO+9hgUKG+R48cxoyyFQ9yDp33AhzIwGfn+5TRyedDyk+Atu52HneocQ==
 
-"@vercel/vc-native-darwin-x64@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-x64/-/vc-native-darwin-x64-68.0.0.tgz#82206d78b8a5c30d23437f8c5e7d61fac26c5e70"
-  integrity sha512-WZcUp+CYSq4mCo3urYAeYSPhwKmOaas8v6J5zm2aJAma1ZhkXfl+tjduv82eMVTct8Ku3Fxe/tXcznwTionp4Q==
+"@vercel/vc-native-darwin-x64@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-darwin-x64/-/vc-native-darwin-x64-68.10.0.tgz#08b67e9002748f898be6c45730f8700b137ebcbd"
+  integrity sha512-Po6Qt75X0FFHC7hb7mJJiXVfQetHJ+hyXHuzugyH6L8kCVYgoynDVyggDl6IO/p48DEPmlTgHJQBXm5SrdglcA==
 
-"@vercel/vc-native-linux-arm64-musl@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64-musl/-/vc-native-linux-arm64-musl-68.0.0.tgz#8822e1c5f19e542e267b5b25c3ca4696f19e98c3"
-  integrity sha512-7ftikD78EjeTOGbLXHdPgBU56XSCJyHt3MvsAZTC9misS3lUIRxTKPJIQNBa4qC2iJaICy7rSnaPqT5y4lJtCQ==
+"@vercel/vc-native-linux-arm64-musl@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64-musl/-/vc-native-linux-arm64-musl-68.10.0.tgz#43517896fc0f66c63acd14b02853ba31afa97160"
+  integrity sha512-fMJHm4nRXJBKPOp2PBwdTvpwwbe1l8TuhOZq9Ml8XSDLS+b7DU6bCQh5TZSYSUHoyne4ENC1DyqtrwX0Mz1U8Q==
 
-"@vercel/vc-native-linux-arm64@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64/-/vc-native-linux-arm64-68.0.0.tgz#f840f1e4b7af5e40314903a2e661494bf34eb262"
-  integrity sha512-hthZskWyxVC8k4Fcaq+2WCWvIAwoZneOUuWRkfHxZd5/GRxGQpyRL82eJZk0UOajKJPSf3aU2f1V4NYrESyvJw==
+"@vercel/vc-native-linux-arm64@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-arm64/-/vc-native-linux-arm64-68.10.0.tgz#fe8a55b19adcde50b800bef096263ecc79ee990d"
+  integrity sha512-coaf7PyAhceFp3SbiqmVFkKjXz4YwQN8/Zk0rR5Q3dfgAkvSASSAh/g6Oe0J/ubxpicbGZFskf/jRPLmQm6beQ==
 
-"@vercel/vc-native-linux-x64-musl@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64-musl/-/vc-native-linux-x64-musl-68.0.0.tgz#5103550a7ab2cd0e10f06cf474b475be8e176d61"
-  integrity sha512-1WUkG8G2ZaP1PMS3uMFlItyAspSU4UPtE+t4hniPiTGGyNQYcGDQd1ZA6QbrC6Pa8kmag27IJWdtLX6SMjweQA==
+"@vercel/vc-native-linux-x64-musl@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64-musl/-/vc-native-linux-x64-musl-68.10.0.tgz#f683a2fa539436d2e0e76b1eaa2a1fcd878189db"
+  integrity sha512-Z6dLha1wOBMyayEY7VtNXjCiwDG2XnUj8sfLmrH4nwVHNmpBQ8dDYQeOMXYtJV3pLB1EaUdRRMUXY1EuZUYAPw==
 
-"@vercel/vc-native-linux-x64@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64/-/vc-native-linux-x64-68.0.0.tgz#f0516129733f812801c9bb7c2e8e97605ae783fe"
-  integrity sha512-qi+8cXsxyYE0/7lyxXbtbGxZXvYUldLTZfrx6T2jVEKr2y7UkNvDorem7lAr2O1QBgg5MqAy6lhuYE9A7k9XRA==
+"@vercel/vc-native-linux-x64@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-linux-x64/-/vc-native-linux-x64-68.10.0.tgz#673a5879a277111b768fc435b8f579f10ed5dff5"
+  integrity sha512-5oDsTTSrBJCMJ8hNZ5Z0WspZ1P5/eEQWYF+qCJdhfetk6iinqKMIe/Xg2j4EyqcWBG86rBiDjuWghlHnHxzYrA==
 
-"@vercel/vc-native-win32-arm64@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-arm64/-/vc-native-win32-arm64-68.0.0.tgz#080b5b71dbfe6dfc2d0c2c2092972e15fb8863d2"
-  integrity sha512-EuehXZNWh1KX23PJ24cAq4WDQ08T78IvQatYPrO4oWmuHUwt07dCgQuJg1n69cNK/BxhfLAIkTElVjeays4ckA==
+"@vercel/vc-native-win32-arm64@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-arm64/-/vc-native-win32-arm64-68.10.0.tgz#a79cd7eafc0a1b88e91350fcc7c93b916bc9347b"
+  integrity sha512-SlEWXAXV50/x3VRQY5VUqr7f+Yv9/ramkni/K1AvOf5+qWqWP/QlS6M6xAH2qO0Ipxy1pK8jtqg15YzwAsDZMQ==
 
-"@vercel/vc-native-win32-x64@68.0.0":
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-x64/-/vc-native-win32-x64-68.0.0.tgz#5151c0c7883ed088a09b1ca15a5211d2f7a1b07c"
-  integrity sha512-tatUAEtWYTsRspeoRtp9ZyeLdzouivHVe4OkuJZa+IAZgHUa4p0iDheuRLUBDf2yxeFt1+rHTAl/MYDimLTYzA==
-
-"@workflow/serde@4.1.0-beta.2":
-  version "4.1.0-beta.2"
-  resolved "https://registry.yarnpkg.com/@workflow/serde/-/serde-4.1.0-beta.2.tgz#ac10377f50e9f83dbf4994edd4fe9c940bcef6a9"
-  integrity sha512-8kkeoQKLDaKXefjV5dbhBj2aErfKp1Mc4pb6tj8144cF+Em5SPbyMbyLCHp+BVrFfFVCBluCtMx+jjvaFVZGww==
+"@vercel/vc-native-win32-x64@68.10.0":
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/@vercel/vc-native-win32-x64/-/vc-native-win32-x64-68.10.0.tgz#0422c3ebabbf14694b3986696847bfebc49b2970"
+  integrity sha512-u7jJw+j8BKyI+fKk3sklE79oAIga0O+1ePA4niOD2u22ODv7PVvkbQ/HREUf0+PRugfmxI4xpMwlv1XeQwTuWA==
 
 abbrev@^3.0.0:
   version "3.0.1"
@@ -1186,7 +1123,7 @@ async-listen@3.0.1:
   resolved "https://registry.yarnpkg.com/async-listen/-/async-listen-3.0.1.tgz#cbe4edeace2b93ebf5cf8092899ee139457978b7"
   integrity sha512-cWMaNwUJnf37C/S5TfCkk/15MwbPRwVYALA2jtjkbHjCmAPiDXyNJy2q3p1KAZzDLHAWyarUWSujUoHR4pEgrA==
 
-async-retry@1.3.3, async-retry@^1.3.3:
+async-retry@^1.3.3:
   version "1.3.3"
   resolved "https://registry.yarnpkg.com/async-retry/-/async-retry-1.3.3.tgz#0e7f36c04d8478e7a58bdbed80cedf977785f280"
   integrity sha512-wfr/jstw9xNi/0teMHrRW7dsz3Lt5ARhYNZ2ewpadnhaIp5mbALhOAP+EAdsC7t4Z6wqsDVv9+W6gm1Dk9mEyw==
@@ -1198,11 +1135,6 @@ async-sema@^3.1.1:
   resolved "https://registry.yarnpkg.com/async-sema/-/async-sema-3.1.1.tgz#e527c08758a0f8f6f9f15f799a173ff3c40ea808"
   integrity sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg==
 
-b4a@^1.6.4:
-  version "1.9.0"
-  resolved "https://registry.yarnpkg.com/b4a/-/b4a-1.9.0.tgz#6336313b6e76b299c397afa68676ec6ebc788845"
-  integrity sha512-dpfcF9fDNR6++cthXR67iyhgqWy9CBouAvIWhIntzBG6cvK/cnIPiZQjBwi/ZqjjBEDGfoNDtmB0kTjroOJ3pQ==
-
 balanced-match@^1.0.0:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-1.0.2.tgz#e83e3a7e3f300b34cb9d87f615fa0cbf357690ee"
@@ -1212,11 +1144,6 @@ balanced-match@^4.0.2:
   version "4.0.4"
   resolved "https://registry.yarnpkg.com/balanced-match/-/balanced-match-4.0.4.tgz#bfb10662feed8196a2c62e7c68e17720c274179a"
   integrity sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==
-
-bare-events@^2.7.0:
-  version "2.9.2"
-  resolved "https://registry.yarnpkg.com/bare-events/-/bare-events-2.9.2.tgz#01d377b64c3c7167b28b52da7add3221aecf2d7f"
-  integrity sha512-AIPKioV7/Y/8KfZ3AAhjPJxLLbY49S64Ym5DakZlUg75qQiTgUq9hEJoEwa4eUezPUlXRy/i5NpsKvo9jgKmoA==
 
 bindings@^1.4.0:
   version "1.5.0"
@@ -1234,9 +1161,9 @@ brace-expansion@^1.1.7:
     concat-map "0.0.1"
 
 brace-expansion@^5.0.12, brace-expansion@^5.0.8:
-  version "5.1.0"
-  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.0.tgz#719c6a5c65fc0dee849b69ff25b4c023458537e2"
-  integrity sha512-aa11Dv491GKnYqxaul3aRJ0szew7yMJMfZPnqD44NjGrZXoj62l41OEDDpdpC4eE2P88vBFfLuSyRhpG91NUvg==
+  version "5.1.4"
+  resolved "https://registry.yarnpkg.com/brace-expansion/-/brace-expansion-5.1.4.tgz#cc914f4877f487e9bcb5c758fc5c6ac53e2bb322"
+  integrity sha512-67xbBmHsLUybwUsV3GakzDq/IcaE7bdwqj3BVasf47RkxthHS8jWUTDVydoODGiIUJbsgqDlII9SAIA83YlfHQ==
   dependencies:
     balanced-match "^4.0.2"
 
@@ -1295,15 +1222,15 @@ convert-hrtime@^3.0.0:
   integrity sha512-7V+KqSvMiHp8yWDuwfww06XleMWVVB9b9tURBx+G7UTADuo5hYPuowKloz4OzOqbPezxgo+fdQ1522WzPG4OeA==
 
 cross-spawn@^7.0.0, cross-spawn@^7.0.3:
-  version "7.0.6"
-  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.0.6.tgz#8a58fe78f00dcd70c370451759dfbfaf03e8ee9f"
-  integrity sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/cross-spawn/-/cross-spawn-7.1.2.tgz#3e2739b30512a074fd9d40681f087ec1dc961f43"
+  integrity sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==
   dependencies:
     path-key "^3.1.0"
     shebang-command "^2.0.0"
     which "^2.0.1"
 
-debug@4, debug@^4.4.1:
+debug@4, debug@4.4.3:
   version "4.4.3"
   resolved "https://registry.yarnpkg.com/debug/-/debug-4.4.3.tgz#c6ae432d9bd9662582fce08709b038c58e9e3d6a"
   integrity sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==
@@ -1411,13 +1338,6 @@ events-intercept@^2.0.0:
   resolved "https://registry.yarnpkg.com/events-intercept/-/events-intercept-2.0.0.tgz#adbf38681c5a4b2011c41ee41f61a34cba448897"
   integrity sha512-blk1va0zol9QOrdZt0rFXo5KMkNPVSp92Eju/Qz8THwKWKRKeE0T8Br/1aW6+Edkyq9xHYgYxn2QtOnUKPUp+Q==
 
-events-universal@^1.0.0:
-  version "1.0.1"
-  resolved "https://registry.yarnpkg.com/events-universal/-/events-universal-1.0.1.tgz#b56a84fd611b6610e0a2d0f09f80fdf931e2dfe6"
-  integrity sha512-LUd5euvbMLpwOF8m6ivPCbhQeSiYVNb8Vs0fQ8QjXo0JTkEHpz8pxdQf0gStltaPpw0Cca8b39KxvK9cfKRiAw==
-  dependencies:
-    bare-events "^2.7.0"
-
 execa@3.2.0:
   version "3.2.0"
   resolved "https://registry.yarnpkg.com/execa/-/execa-3.2.0.tgz#18326b79c7ab7fbd6610fd900c1b9e95fa48f90a"
@@ -1453,11 +1373,6 @@ fast-deep-equal@^3.1.1:
   version "3.1.3"
   resolved "https://registry.yarnpkg.com/fast-deep-equal/-/fast-deep-equal-3.1.3.tgz#3a7d56b559d6cbc3eb512325244e619a65c6c525"
   integrity sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==
-
-fast-fifo@^1.2.0, fast-fifo@^1.3.2:
-  version "1.3.2"
-  resolved "https://registry.yarnpkg.com/fast-fifo/-/fast-fifo-1.3.2.tgz#286e31de96eb96d38a97899815740ba2a4f3640c"
-  integrity sha512-/d9sfos4yxzpwkDkuN7k2SqFKtYNmCTzgfEpz82x34IM9/zc8KGxQoXg1liNC/izpRM/MBdt44Nmx41ZWqk+FQ==
 
 fast-glob@^3.2.7:
   version "3.3.3"
@@ -1542,9 +1457,9 @@ get-stream@^6.0.0:
   integrity sha512-ts6Wi+2j3jQjqi70w5AlN8DFnkSwC+MqmxEzdEALB2qXZYV3X/b1CTfgPLGJNMeAWxdPfU8FO1ms3NUfaHCPYg==
 
 get-tsconfig@^4.7.5:
-  version "4.14.3"
-  resolved "https://registry.yarnpkg.com/get-tsconfig/-/get-tsconfig-4.14.3.tgz#7bcc9f3ab5fb6d30ad0a301898c859d34164dcd9"
-  integrity sha512-++QEw4DIY7WGoukz+/+A/8dGYPT9l9yIadnmSgZ8Rjr3YVSVDipQSO9CdnJo9ePqFqUUqh+wk9uIaoiAwsiPkA==
+  version "4.14.7"
+  resolved "https://registry.yarnpkg.com/get-tsconfig/-/get-tsconfig-4.14.7.tgz#bc56d126392329319f2b1dd761305db0fd9f6a48"
+  integrity sha512-uT5DTS9DxGH3MRSl+tqgUAeHHOG9eiJQQS6U3fWoP3W2o3qeo8EZTGXVy97+/0RGZTykasxCr2coaVs/vGsujA==
   dependencies:
     resolve-pkg-maps "^1.0.0"
 
@@ -1664,11 +1579,6 @@ jose@5.9.6:
   resolved "https://registry.yarnpkg.com/jose/-/jose-5.9.6.tgz#77f1f901d88ebdc405e57cce08d2a91f47521883"
   integrity sha512-AMlnetc9+CV9asI19zHmrgS/WYsWUwCn2R7RzlbJWD7F9eWYUTGyBmU9o6PxngtLGOiDGPRu+Uc4fhKzbpteZQ==
 
-jose@6.2.3:
-  version "6.2.3"
-  resolved "https://registry.yarnpkg.com/jose/-/jose-6.2.3.tgz#0975197ad973251221c658a3cddc4b951a250c2d"
-  integrity sha512-YYVDInQKFJfR/xa3ojUTl8c2KoTwiL1R5Wg9YCydwH0x0B9grbzlg5HC7mMjCtUJjbQ/YnGEZIhI5tCgfTb4Hw==
-
 jose@^5.9.6:
   version "5.10.0"
   resolved "https://registry.yarnpkg.com/jose/-/jose-5.10.0.tgz#c37346a099d6467c401351a9a0c2161e0f52c4be"
@@ -1708,20 +1618,10 @@ jsonfile@^6.0.1:
   optionalDependencies:
     graceful-fs "^4.1.6"
 
-jsonlines@0.1.1:
-  version "0.1.1"
-  resolved "https://registry.yarnpkg.com/jsonlines/-/jsonlines-0.1.1.tgz#4fcd246dc5d0e38691907c44ab002f782d1d94cc"
-  integrity sha512-ekDrAGso79Cvf+dtm+mL8OBI2bmAOt3gssYs833De/C9NmIpWDWyUO4zPgB5x2/OhY366dkhgfPMYfwZF7yOZA==
-
-lru-cache@^10.4.3:
-  version "10.4.3"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-10.4.3.tgz#410fc8a17b70e598013df257c2446b7f3383f119"
-  integrity sha512-JNAzZcXrCt42VGLuYz0zfAzDfAvJWW6AfYlDBQyDV5DClI2m5sAmK+OIO7s59XfsRsWHp02jAJrRadPRGTt6SQ==
-
 lru-cache@^11.0.0:
-  version "11.5.3"
-  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.5.3.tgz#a7767b4034e35269562d2b9da2b185b5df70c421"
-  integrity sha512-U4N8FgzmWxc8k1VH8Kr6lQg18U7Fjvby6wXHVRX/ZZ7IwWbRMgrRbP0Wrb5q5NVinryp4SQampHKdvtecItxUg==
+  version "11.6.0"
+  resolved "https://registry.yarnpkg.com/lru-cache/-/lru-cache-11.6.0.tgz#605d91f94adddbaf19a17d61d2c73bb542e84b71"
+  integrity sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ==
 
 lru-cache@^6.0.0:
   version "6.0.0"
@@ -1826,7 +1726,7 @@ ms@2.1.2:
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.2.tgz#d09d1f357b443f493382a8eb3ccd183872ae6009"
   integrity sha512-sGkPx+VjMtmA6MX27oA4FBFELFCZZ4S4XqeGOXCv68tT+jb3vk/RyaKWP0PTKyWtmLSM0b+adUTEvbs1PEaH2w==
 
-ms@2.1.3, ms@^2.1.3:
+ms@^2.1.3:
   version "2.1.3"
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
@@ -2011,17 +1911,12 @@ picocolors@1.0.0:
   resolved "https://registry.yarnpkg.com/picocolors/-/picocolors-1.0.0.tgz#cb5bdc74ff3f51892236eaf79d68bc44564ab81c"
   integrity sha512-1fygroTLlHu66zi26VoTDv8yRgm0Fccecssto+MhsZ0D/DGW2sm8E8AjW7NU5VVTRt5GxbeZ5qBuJr+HyLYkjQ==
 
-picocolors@^1.1.1:
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/picocolors/-/picocolors-1.1.1.tgz#3d321af3eab939b083c8f929a1d12cda81c26b6b"
-  integrity sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==
-
 picomatch@^2.3.1:
   version "2.3.2"
   resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-2.3.2.tgz#5a942915e26b372dc0f0e6753149a16e6b1c5601"
   integrity sha512-V7+vQEJ06Z+c5tSye8S+nHUfI51xoXIXjHQ99cQtKUkQqqO1kO/KCJUfZXuB47h/YBlDhah2H3hdUGXn8ie0oA==
 
-picomatch@^4.0.2:
+picomatch@^4.0.2, picomatch@^4.0.4:
   version "4.0.7"
   resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-4.0.7.tgz#6313360034ccb36b3dc61ecbdff78121f90fe21f"
   integrity sha512-qcJu88Q2IWqJsDD529JKMdwGm/dvInW4HvQnRwiH9JtihJvzGOscDtHE3x1pBKeUOTysQ8kVmLnJ2kJu7yhcGA==
@@ -2130,17 +2025,6 @@ run-parallel@^1.1.9:
   resolved "https://registry.yarnpkg.com/safer-buffer/-/safer-buffer-2.1.2.tgz#44fa161b0187b9549dd84bb91802f9bd8385cd6a"
   integrity sha512-YZo3K82SD7Riyi0E1EQPojLz7kpepnSQI9IyPbHHg1XXXevb5dJI7tpyN2ADxGcQbHG7vcyRHk0cbwqcQriUtg==
 
-sandbox@5.0.0:
-  version "5.0.0"
-  resolved "https://registry.yarnpkg.com/sandbox/-/sandbox-5.0.0.tgz#dcc2ca2302f00f54f3b915718c443910a628277b"
-  integrity sha512-2NPWZxRrsaf5Ka4k04caZ/BWehi+8tdunQ7X+hqdfNs3tVGcDixezqbMgC+MYu3DAnlzJyA9A6RO9p+SxlZoqQ==
-  dependencies:
-    "@vercel/sandbox" "5.0.0"
-    async-retry "1.3.3"
-    debug "^4.4.1"
-    ws "^8.21.0"
-    zod "^4.6.7"
-
 semver@6.3.1:
   version "6.3.1"
   resolved "https://registry.yarnpkg.com/semver/-/semver-6.3.1.tgz#556d2ef8689146e46dcea4bfdd095f3434dffcb4"
@@ -2205,40 +2089,15 @@ stat-mode@0.3.0:
   resolved "https://registry.yarnpkg.com/statuses/-/statuses-1.5.0.tgz#161c7dac177659fd9811f43771fa99381478628c"
   integrity sha512-OpZ3zP+jT1PI7I8nemJX4AKmAX070ZkYPVWV/AaKTJl+tXCTGyVdC1a4SL8RUQYEwk/f34ZX8UTykN68FwrqAA==
 
-streamx@^2.15.0:
-  version "2.28.1"
-  resolved "https://registry.yarnpkg.com/streamx/-/streamx-2.28.1.tgz#376cd42a089505a69bec0efdb5189aa45586141f"
-  integrity sha512-zEzXb0s5Cds7tqMH6rhZ05lcJydCWiQPEwiNngVqzsxCc962vLY4Uw+mW7od8kDH258k2Uz/JrOkdIAAhSh9VA==
-  dependencies:
-    events-universal "^1.0.0"
-    fast-fifo "^1.3.2"
-    text-decoder "^1.1.0"
-
 strip-final-newline@^2.0.0:
   version "2.0.0"
   resolved "https://registry.yarnpkg.com/strip-final-newline/-/strip-final-newline-2.0.0.tgz#89b852fb2fcbe936f6f4b3187afb0a12c1ab58ad"
   integrity sha512-BrpvfNAE3dcvq7ll3xVumzjKjZQ5tI1sEUIKr3Uoks0XUl45St3FlatVqef9prk4jRDzhW6WZg+3bk93y6pLjA==
 
-tar-stream@3.1.7:
-  version "3.1.7"
-  resolved "https://registry.yarnpkg.com/tar-stream/-/tar-stream-3.1.7.tgz#24b3fb5eabada19fe7338ed6d26e5f7c482e792b"
-  integrity sha512-qJj60CXt7IU1Ffyc3NJMjh6EkuCFej46zUqJ4J7pqYlThyd9bO0XBTmcOIhSzZJVWfsLks0+nle/j538YAW9RQ==
-  dependencies:
-    b4a "^1.6.4"
-    fast-fifo "^1.2.0"
-    streamx "^2.15.0"
-
 tar@7.5.11, tar@7.5.22, tar@8.0.3, tar@^7.4.0:
   version "8.0.3"
   resolved "https://registry.yarnpkg.com/tar/-/tar-8.0.3.tgz#72940911d647a82785300bbb72055917d6e83d13"
   integrity sha512-S+Gnl5H2+dD5DF7h4e6BOftgFcCqPv3rDRXCvhPLPeX7o2hnQ/aCax5bjdzRBb886xvBGR1vs+wHComyXbnRhQ==
-
-text-decoder@^1.1.0:
-  version "1.2.7"
-  resolved "https://registry.yarnpkg.com/text-decoder/-/text-decoder-1.2.7.tgz#5d073a9a74b9c0a9d28dfadcab96b604af57d8ba"
-  integrity sha512-vlLytXkeP4xvEq2otHeJfSQIRyWxo/oZGEbXrtEEF9Hnmrdly59sUbzZ/QgyWuLYHctCHxFF4tRQZNQ9k60ExQ==
-  dependencies:
-    b4a "^1.6.4"
 
 throttleit@^2.1.0:
   version "2.1.0"
@@ -2322,15 +2181,15 @@ undici-types@~5.26.4:
   resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-5.26.5.tgz#bcd539893d00b56e964fd2657a4866b221a65617"
   integrity sha512-JlCMO+ehdEIKqlFxk6IfVoAUVmgz7cU7zD/h9XZ0qzeosSHmUJVOzSQvvYSYWXkFXC+IfLKSIffhv0sVZup6pA==
 
-undici@5.28.4, undici@5.29.0, undici@8.14.0, undici@^8.12.4:
+undici@5.28.4, undici@5.29.0, undici@8.14.0:
   version "8.14.0"
   resolved "https://registry.yarnpkg.com/undici/-/undici-8.14.0.tgz#25f8b8172b69c5f67f1b671522052030451748e6"
   integrity sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==
 
 undici@^6.23.0:
-  version "6.29.1"
-  resolved "https://registry.yarnpkg.com/undici/-/undici-6.29.1.tgz#a3317c5df0236e0633727d9a7bd4f7ed195d8575"
-  integrity sha512-EvRlUt/QqAEvXdQeRMYUfwOQsfzpDztykrG2owGEE/rBOBoYv9uF39ZzsNDh4lTFHhTr2XOZjKkYgueD12ZmGA==
+  version "6.29.2"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-6.29.2.tgz#231467f3c8053147ed486b9724b28f142528fad2"
+  integrity sha512-C+UmjyhIX6k9Mtr3VtxoPU6FmxV44MSEX/y/TSJG67OkAAYdrCUyBf9V9WGGejinKm/x3vj9CYCTmF5NV0cq2w==
 
 universalify@^2.0.0:
   version "2.0.1"
@@ -2355,19 +2214,19 @@ uuid@14.0.1:
   integrity sha512-6ZxzVpzDXDa3bJWaHilVayA+BH/1zmxCJoVgvmqJnid/gPoKHxUrS/aC/T6LGQtNHT+XHG9fXPJB4d+IrU30Ew==
 
 vercel@^68.0.0:
-  version "68.0.0"
-  resolved "https://registry.yarnpkg.com/vercel/-/vercel-68.0.0.tgz#0195e1c9e9996fdb362dba3411cab293f7592461"
-  integrity sha512-SrT72s7SutWi9uQsT26yzaU/IroE13btvQFNDnYfm+pL401tFu31YbYnJH3q8JQu3tn/a57Jbd68k7FTvrjkZQ==
+  version "68.10.0"
+  resolved "https://registry.yarnpkg.com/vercel/-/vercel-68.10.0.tgz#d903c3741c47dcf52a4896e5a283342e75115889"
+  integrity sha512-Y+XfQvbm/dRRBkQvGeInDkTI8/DjRqxEv0B3RcrecDd5pBSduD54q0uQ6FvJhK688A+hi2JaE+8nxmwLQfn0PA==
   optionalDependencies:
-    "@vercel/cli-support" "68.0.0"
-    "@vercel/vc-native-darwin-arm64" "68.0.0"
-    "@vercel/vc-native-darwin-x64" "68.0.0"
-    "@vercel/vc-native-linux-arm64" "68.0.0"
-    "@vercel/vc-native-linux-arm64-musl" "68.0.0"
-    "@vercel/vc-native-linux-x64" "68.0.0"
-    "@vercel/vc-native-linux-x64-musl" "68.0.0"
-    "@vercel/vc-native-win32-arm64" "68.0.0"
-    "@vercel/vc-native-win32-x64" "68.0.0"
+    "@vercel/cli-support" "68.10.0"
+    "@vercel/vc-native-darwin-arm64" "68.10.0"
+    "@vercel/vc-native-darwin-x64" "68.10.0"
+    "@vercel/vc-native-linux-arm64" "68.10.0"
+    "@vercel/vc-native-linux-arm64-musl" "68.10.0"
+    "@vercel/vc-native-linux-x64" "68.10.0"
+    "@vercel/vc-native-linux-x64-musl" "68.10.0"
+    "@vercel/vc-native-win32-arm64" "68.10.0"
+    "@vercel/vc-native-win32-x64" "68.10.0"
 
 web-vitals@0.2.4:
   version "0.2.4"
@@ -2398,11 +2257,6 @@ wrappy@1:
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/wrappy/-/wrappy-1.0.2.tgz#b5243d8f3ec1aa35f1364605bc0d1036e30ab69f"
   integrity sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==
-
-ws@^8.21.0:
-  version "8.23.0"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-8.23.0.tgz#e1af4314ad9d4cfde4684d08a9f09b322830e84e"
-  integrity sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==
 
 xdg-app-paths@5:
   version "5.5.1"
@@ -2459,7 +2313,7 @@ zod@4.1.11:
   resolved "https://registry.yarnpkg.com/zod/-/zod-4.1.11.tgz#4aab62f76cfd45e6c6166519ba31b2ea019f75f5"
   integrity sha512-WPsqwxITS2tzx1bzhIKsEs19ABD5vmCVa4xBo2tq/SrV4RNZtfws1EnCWQXM6yh8bD08a1idvkB5MZSBiZsjwg==
 
-zod@4.6.7, zod@^4.6.6, zod@^4.6.7:
+zod@4.6.7, zod@^4.6.6:
   version "4.6.7"
   resolved "https://registry.yarnpkg.com/zod/-/zod-4.6.7.tgz#e806cf64a7f4e37635ce9f2f52c04c3766f75e5b"
   integrity sha512-g8W2D2kU6a8untc053fX1uVBKzM7yqAxW/3zwk83+6RyF2+SKOuV+c0wBDhUwzV1PaGapmZH+rmcUzPf+3CGwg==
