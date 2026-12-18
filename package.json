@@ -1,6 +1,6 @@
 {
   "devDependencies": {
-    "vercel": "^68.0.0"
+    "vercel": "^69.0.0"
   },
   "resolutions": {
     "**/tar": "8.0.3",
